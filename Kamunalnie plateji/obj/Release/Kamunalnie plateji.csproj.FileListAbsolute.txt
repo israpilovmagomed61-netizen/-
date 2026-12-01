@@ -1,0 +1,15 @@
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\bin\Release\Kamunalnie plateji.exe.config
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\bin\Release\Kamunalnie plateji.exe
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\bin\Release\Kamunalnie plateji.pdb
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\Kamunalnie plateji.csproj.AssemblyReference.cache
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\MainWindow.g.cs
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\App.g.cs
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\Kamunalnie plateji_MarkupCompile.cache
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\Kamunalnie plateji_MarkupCompile.lref
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\MainWindow.baml
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\Kamunalnie plateji.g.resources
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\Kamunalnie_plateji.Properties.Resources.resources
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\Kamunalnie plateji.csproj.GenerateResource.cache
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\Kamunalnie plateji.csproj.CoreCompileInputs.cache
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\Kamunalnie plateji.exe
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Release\Kamunalnie plateji.pdb

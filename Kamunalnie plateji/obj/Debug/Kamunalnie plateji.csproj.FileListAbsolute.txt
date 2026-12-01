@@ -1,0 +1,15 @@
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\Kamunalnie plateji.csproj.AssemblyReference.cache
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\MainWindow.g.cs
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\App.g.cs
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\Kamunalnie plateji_MarkupCompile.cache
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\Kamunalnie plateji_MarkupCompile.lref
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\bin\Debug\Kamunalnie plateji.exe.config
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\bin\Debug\Kamunalnie plateji.exe
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\bin\Debug\Kamunalnie plateji.pdb
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\MainWindow.baml
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\Kamunalnie plateji.g.resources
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\Kamunalnie_plateji.Properties.Resources.resources
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\Kamunalnie plateji.csproj.GenerateResource.cache
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\Kamunalnie plateji.csproj.CoreCompileInputs.cache
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\Kamunalnie plateji.exe
+D:\Praktika\Kamunalnie plateji\Kamunalnie plateji\obj\Debug\Kamunalnie plateji.pdb
