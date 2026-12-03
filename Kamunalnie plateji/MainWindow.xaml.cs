@@ -88,5 +88,10 @@ namespace Kamunalnie_plateji
         {
             this.Close();
         }
+
+        private void txtBatt_TextChanged(object sender, TextChangedEventArgs e)
+        {
+
+        }
     }
 }

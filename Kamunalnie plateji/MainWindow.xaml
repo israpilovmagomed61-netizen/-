@@ -8,7 +8,7 @@
         Title="MainWindow" Height="350" Width="569" Background="#FF678823">
     <Grid Margin="0,0,-19,8">
         <Canvas>
-            <TextBox Name="txtBatt" Width="80" Height="30" Margin="78,45,642,359"/>
+            <TextBox Name="txtBatt" Width="80" Height="30" Margin="78,45,642,359" TextChanged="txtBatt_TextChanged"/>
             <TextBox Name="txtKub" Width="80" Height="30" Margin="78,103,642,301"/>
             <TextBox Name="txtMvkube" Width="80" Height="30" Margin="78,156,642,248"/>
             <TextBox Name="txtX" Width="80" Height="30" Margin="382,45,338,359" />
